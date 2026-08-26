@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dilip B Sundarraj — Lead Engineer, AI Platform</title>
+<meta name="description" content="Dilip B Sundarraj - Lead Engineer, AI Platform. Technical lead for Target's enterprise GenAI platform. 17 years in distributed backend systems.">
+<meta name="author" content="Dilip B Sundarraj">
+<link rel="canonical" href="https://dilipsundarraj.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%84%3C/text%3E%3C/svg%3E">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dilip B Sundarraj — Lead Engineer, AI Platform">
+<meta property="og:description" content="Dilip B Sundarraj - Lead Engineer, AI Platform. Technical lead for Target's enterprise GenAI platform. 17 years in distributed backend systems.">
+<meta property="og:url" content="https://dilipsundarraj.com/">
+<meta name="twitter:card" content="summary">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+img { max-width: 100%; height: auto; }
+</style>
+<style>
+:root {
+  --paper:        #fbfcfd;
+  --surface:      #f2f5f7;
+  --ink:          #161a1f;
+  --ink-2:        #3a444e;
+  --muted:        #5d6a76;
+  --rule:         #dee5eb;
+  --rule-strong:  #c3ced8;
+  --accent:       #0d5c63;
+  --accent-quiet: #e2eeef;
+
+  --f-sans:  "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --f-serif: "IBM Plex Serif", Charter, Georgia, "Times New Roman", serif;
+  --f-mono:  "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --measure: 72ch;
+  --step-0: 0.9375rem;
+  --step-1: 1.0625rem;
+  --step-2: 1.375rem;
+  --step-3: 1.875rem;
+  --step-4: 2.75rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:        #0f1216;
+    --surface:      #171c21;
+    --ink:          #e7ecf0;
+    --ink-2:        #bcc6cf;
+    --muted:        #909ca7;
+    --rule:         #242b32;
+    --rule-strong:  #38424c;
+    --accent:       #62c0c7;
+    --accent-quiet: #14292b;
+  }
+}
+
+:root[data-theme="dark"] {
+  --paper:        #0f1216;
+  --surface:      #171c21;
+  --ink:          #e7ecf0;
+  --ink-2:        #bcc6cf;
+  --muted:        #909ca7;
+  --rule:         #242b32;
+  --rule-strong:  #38424c;
+  --accent:       #62c0c7;
+  --accent-quiet: #14292b;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--f-serif);
+  font-size: var(--step-1);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* ---------- header ---------- */
+
+.masthead { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.masthead h1 {
+  font-family: var(--f-sans);
+  font-size: var(--step-4);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.masthead .role {
+  font-family: var(--f-sans);
+  font-size: var(--step-2);
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: -0.01em;
+}
+
+.contact {
+  font-family: var(--f-mono);
+  font-size: 0.8125rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  padding-top: 0.35rem;
+}
+
+.contact .patent-line { color: var(--accent); font-weight: 500; }
+.contact a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--rule-strong); }
+.contact a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.contact a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* ---------- sections ---------- */
+
+.sec { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.sec > h2 {
+  font-family: var(--f-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+  margin: 0;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.lede {
+  font-family: var(--f-sans);
+  font-size: var(--step-3);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.trajectory { display: flex; flex-direction: column; gap: 1rem; margin: 0; }
+.trajectory div { color: var(--ink-2); }
+.trajectory .k {
+  font-family: var(--f-sans);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ---------- skills ---------- */
+
+.skills { display: flex; flex-direction: column; gap: 0.9rem; }
+
+.skillrow {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 0.35rem 1.25rem;
+  align-items: baseline;
+}
+
+.skillrow dt {
+  font-family: var(--f-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+}
+
+.skillrow dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.skillrow dd span {
+  font-family: var(--f-mono);
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 0.2rem 0.45rem;
+}
+
+.skillrow.primary dt { color: var(--accent); }
+.skillrow.primary dd span {
+  color: var(--accent);
+  background: var(--accent-quiet);
+  border-color: var(--accent-quiet);
+}
+
+@media (max-width: 560px) {
+  .skillrow { grid-template-columns: 1fr; }
+}
+
+/* ---------- experience ---------- */
+
+.employer { display: flex; flex-direction: column; gap: 1.75rem; }
+
+.employer > .emp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.emp-head h3 {
+  font-family: var(--f-sans);
+  font-size: var(--step-2);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.emp-head .span {
+  font-family: var(--f-mono);
+  font-size: 0.8125rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.stint { display: flex; flex-direction: column; gap: 0.6rem; }
+
+.stint-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 1rem;
+}
+
+.stint-head h4 {
+  font-family: var(--f-sans);
+  font-size: var(--step-1);
+  font-weight: 600;
+  margin: 0;
+}
+
+.stint-head .span {
+  font-family: var(--f-mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.stint > .scope {
+  font-style: italic;
+  color: var(--muted);
+  font-size: var(--step-0);
+  margin: 0;
+}
+
+.stint ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.55rem; }
+.stint li { color: var(--ink-2); }
+.stint li::marker { color: var(--rule-strong); }
+
+.stint .k {
+  font-family: var(--f-sans);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.m {
+  font-family: var(--f-sans);
+  font-weight: 600;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.stack {
+  font-family: var(--f-mono);
+  font-size: 0.75rem;
+  line-height: 1.7;
+  color: var(--muted);
+  background: var(--surface);
+  border-left: 2px solid var(--rule-strong);
+  padding: 0.6rem 0.85rem;
+  margin: 0;
+  overflow-x: auto;
+}
+
+.stack b { font-weight: 600; color: var(--ink-2); }
+
+.award {
+  font-family: var(--f-sans);
+  font-size: var(--step-0);
+  color: var(--ink-2);
+  background: var(--accent-quiet);
+  border-left: 2px solid var(--accent);
+  padding: 0.7rem 0.9rem;
+  margin: 0;
+}
+
+.award b { color: var(--ink); }
+
+/* client engagements under Cognizant */
+
+.client { display: flex; flex-direction: column; gap: 0.55rem; }
+
+.client-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 1rem;
+}
+
+.client-head h4 {
+  font-family: var(--f-sans);
+  font-size: var(--step-0);
+  font-weight: 600;
+  margin: 0;
+}
+
+.client-head .span {
+  font-family: var(--f-mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.client ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.45rem; }
+.client li { color: var(--ink-2); font-size: var(--step-0); }
+.client li::marker { color: var(--rule-strong); }
+
+/* ---------- education ---------- */
+
+.edu { display: flex; flex-direction: column; gap: 0.2rem; }
+.edu .degree { font-family: var(--f-sans); font-weight: 600; }
+.edu .school { color: var(--muted); font-size: var(--step-0); }
+
+/* ---------- print ---------- */
+
+@media print {
+  :root {
+    --paper: #ffffff; --surface: #f4f6f7; --ink: #000000;
+    --ink-2: #1c1c1c; --muted: #4a4a4a; --rule: #cccccc;
+    --rule-strong: #999999; --accent: #0a4a50; --accent-quiet: #eef4f4;
+  }
+  .page { padding: 0; max-width: none; gap: 1.75rem; }
+  .stint, .client { break-inside: avoid; }
+  .sec > h2 { break-after: avoid; }
+}
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.btn {
+  font-family: var(--f-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--accent);
+  background: var(--accent-quiet);
+  border: 1px solid var(--accent-quiet);
+  border-radius: 3px;
+  padding: 0.45rem 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  line-height: 1.4;
+}
+.btn:hover { border-color: var(--accent); }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media print { .actions { display: none; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <h1>Dilip B Sundarraj</h1>
+    <div class="role">Lead Engineer — AI Platform</div>
+    <div class="contact">
+      <span>Minneapolis, MN</span>
+      <a href="https://linkedin.com/in/dilip-bandla-sundarraj">linkedin.com/in/dilip-bandla-sundarraj</a>
+      <span class="patent-line">US Patent App. #17558007 — Delivery Management Platform</span>
+    </div>
+  </header>
+
+  <div class="actions">
+    <a class="btn" href="Dilip_Sundarraj_Resume.pdf" download>Download PDF</a>
+    <button class="btn" type="button" onclick="window.print()">Print</button>
+  </div>
+
+  <section class="sec">
+    <h2>Summary</h2>
+    <p class="lede">I lead the architecture of the GenAI platform every team at Target builds on.</p>
+    <div class="trajectory">
+      <div>I own the architecture behind Target's GenAI platform — the multi-provider model gateway spanning Google, OpenAI, and Anthropic, agent frameworks and tracing, evaluation and model monitoring, moderation and AI-safety enforcement, batch throughput, and observability.</div>
+      <div>Agent development and evaluation run through both halves of my work: I integrated Google's Agent Development Kit into the platform's agent builder so tenant teams stopped assembling their own frameworks, and advanced the platform's evaluation capability from V0 to release in partnership with Data Science.</div>
+      <div>I moved into GenAI in April 2024 after 15 years in backend systems, with no prior experience in the domain — and within nine months had shipped three applications (RAG systems, LangChain and LangGraph agents, a text-to-SQL agent that moved merchandising off spreadsheets) plus my first platform contributions.</div>
+      <div>I've spent 17 years in distributed backend systems — Java, Kotlin, Spring Boot, Micronaut, Kafka at Kubernetes scale — and much of that time setting technical direction across a portfolio of services.</div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Core Skills</h2>
+    <dl class="skills">
+      <div class="skillrow primary">
+        <dt>AI Platform</dt>
+        <dd>
+          <span>GenAI platform engineering</span>
+          <span>Multi-provider model gateway (Google, OpenAI, Anthropic)</span>
+          <span>Moderation &amp; AI-safety guardrails</span>
+          <span>Agent observability &amp; tracing (OpenTelemetry, Opik)</span>
+          <span>Evaluation &amp; model monitoring</span>
+          <span>Model Context Protocol (MCP)</span>
+        </dd>
+      </div>
+      <div class="skillrow primary">
+        <dt>LLM Applications</dt>
+        <dd>
+          <span>LLM application development</span>
+          <span>Retrieval-Augmented Generation (RAG)</span>
+          <span>Vector databases</span>
+          <span>AI agents (LangChain, LangGraph, Google ADK)</span>
+          <span>Google Vertex AI</span>
+          <span>Prompt engineering</span>
+          <span>Text-to-SQL</span>
+        </dd>
+      </div>
+      <div class="skillrow">
+        <dt>Languages</dt>
+        <dd>
+          <span>Java</span><span>Kotlin</span><span>Python</span>
+          <span>TypeScript/JavaScript</span><span>Groovy</span><span>SQL</span>
+        </dd>
+      </div>
+      <div class="skillrow">
+        <dt>Frameworks</dt>
+        <dd>
+          <span>Spring Boot</span><span>Spring WebFlux</span><span>Spring Cloud</span>
+          <span>Spring Kafka</span><span>Spring Data (JPA/R2DBC/JDBC)</span>
+          <span>Micronaut</span><span>FastAPI</span><span>Flask</span><span>React</span><span>Next.js</span>
+        </dd>
+      </div>
+      <div class="skillrow">
+        <dt>Architecture</dt>
+        <dd>
+          <span>Microservices</span><span>Event-driven systems</span><span>REST APIs</span>
+          <span>Reactive/non-blocking</span>
+          <span>Resilience patterns (retry, circuit breaker, bulkhead)</span>
+        </dd>
+      </div>
+      <div class="skillrow">
+        <dt>Data &amp; Messaging</dt>
+        <dd>
+          <span>Apache Kafka</span><span>PostgreSQL</span><span>Redis</span>
+          <span>Oracle</span><span>MongoDB</span>
+        </dd>
+      </div>
+      <div class="skillrow">
+        <dt>Platform &amp; Ops</dt>
+        <dd>
+          <span>Kubernetes</span><span>Docker</span><span>GCP</span><span>OpenTelemetry</span>
+          <span>CI/CD (Vela, Drone)</span><span>Grafana</span><span>InfluxDB</span><span>Git</span>
+        </dd>
+      </div>
+      <div class="skillrow">
+        <dt>Testing</dt>
+        <dd>
+          <span>JUnit</span><span>Kotest</span><span>Spock</span><span>Cucumber (BDD)</span>
+          <span>Test-Driven Development</span><span>Performance testing</span>
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="sec">
+    <h2>Experience</h2>
+
+    <div class="employer">
+      <div class="emp-head">
+        <h3>Target · Minneapolis, MN</h3>
+        <span class="span">Oct 2015 – Present</span>
+      </div>
+
+      <article class="stint">
+        <div class="stint-head">
+          <h4>Lead Engineer, AI Platform</h4>
+          <span class="span">Jan 2025 – Present</span>
+        </div>
+        <p class="scope">Technical lead on Target's enterprise GenAI platform — the multi-tenant platform every application team in the company builds and runs AI applications on.</p>
+        <ul>
+          <li><span class="k">Multi-provider model gateway:</span> led the design of the gateway layer that integrates Google, OpenAI, Anthropic, and future model providers, and wrote the core implementation. Each provider's integration is isolated, so a change to one carries no regression risk to the others; drove the rest of the team onto the same structure and testing patterns.</li>
+          <li><span class="k">Agent observability and tracing:</span> stood up the OpenTelemetry collector from scratch as the bridge between agents and trace platforms such as Opik. Diagnosed a mismatch between the collector's separate trace, metric, log, and health-check ports and the internal application platform's routing expectations, and introduced an Nginx routing layer to resolve it. Integrated with the agent builder for end-to-end trace publishing — unblocking evaluation for agentic applications and supporting tenant teams writing their own evals.</li>
+          <li><span class="k">Engineering standards for AI-assisted development:</span> authored in-repo coding skills that guide both engineers and AI coding agents toward consistent implementations — HTTP client patterns (Spring WebClient, Kotlin coroutines, Flow streaming, shared retry/circuit-breaker/timeout utilities) and controller-level integration testing (Kotest, WireMock, WebTestClient) — cutting pattern drift and review friction as the codebase grew across providers.</li>
+          <li><span class="k">AI safety and moderation:</span> re-architected the Moderation API to isolate real-time from batch traffic on independent clusters, eliminating noisy-neighbor contention between tenants and cutting tenant-facing outages. Led the Model Armor integration spike across pre-processing, post-processing, inline, and async enforcement, and set policy and governance strategy with Responsible AI partners.</li>
+          <li><span class="k">Batch platform — <span class="m">15+ incidents per week to zero</span>:</span> re-architected batch processing around asynchronous, event-driven execution with modular processors and config-driven concurrency in Kotlin coroutines. Added event-driven lifecycle tracking, image-to-text processing, and automated archival, and migrated persistence from JPA to JDBI. Took one of the platform's most heavily used systems from chronically unstable to incident-free — on the execution path that runs inference at roughly half the cost of real-time and streaming.</li>
+          <li><span class="k">Resiliency and data integrity:</span> added dual persistence (Redis + database) and schema-validated Kafka ingestion to the usage-tracking service, with automatic fallback routing for quota and usage APIs during Redis outages — <span class="m">600 TPS sustained through peak with zero data loss</span> and uninterrupted tenant access.</li>
+          <li><span class="k">Agent platform and evaluation:</span> integrated Google's Agent Development Kit (ADK) into the platform's agent builder, giving tenant teams a supported path to build agents instead of assembling their own frameworks per team; advanced the platform's evaluation capability from V0 through release with Data Science, including a dedicated OpenTelemetry collector path around cluster stability constraints.</li>
+          <li><span class="k">Observability foundations:</span> built a reusable JVM library standardizing HTTP request/response logging and Kafka publishing across platform services, with drop-in Micronaut integration; led the monitoring service POC (Kotlin, Micronaut, Kafka) that set the data model for platform-wide model monitoring.</li>
+          <li><span class="k">Enterprise enablement and architecture:</span> exposed batch capabilities through the company's AI Studio — the front door through which every application team at Target accesses generative AI — for self-serve multi-tenant use; led the MCP registry POC and the groundwork for MCP servers at Target; ran the GCP hosting analysis positioning the platform for multi-cloud; authored ADRs, internal blogs, and the 2025 GenAI peak support playbook that replaced tribal knowledge in incident response; mentored engineers onto the platform.</li>
+        </ul>
+        <p class="award"><b>Evaluation Vanguards — 2025 Leadership Award.</b> Recognized by the VP of Data Science, Generative AI Activation, for architectural leadership standing up the app monitoring and evaluation pipeline.</p>
+        <p class="stack"><b>Stack</b> — Kotlin, Java, Micronaut, Spring WebClient, Kafka, Redis, PostgreSQL, JDBI, Kotlin coroutines, Kubernetes, GCP, OpenTelemetry, Nginx, Docker, Google ADK, MCP, Kotest, WireMock</p>
+      </article>
+
+      <article class="stint">
+        <div class="stint-head">
+          <h4>Lead Engineer, Generative AI</h4>
+          <span class="span">Apr 2024 – Jan 2025</span>
+        </div>
+        <p class="scope">Building generative-AI applications and agent workflows for teams across Target.</p>
+        <ul>
+          <li><span class="k">Text-to-SQL database agent — POC to production:</span> built a conversational agent that turns natural-language questions into SQL, runs it against the enterprise data warehouse, and returns the answer as a chart. Built the chatbot interface from scratch and the backend behind it — API contract, vector-store ingestion strategy, error handling — with retrieval-augmented generation over schema and query context keeping generated SQL grounded. Presented it at Target's Demo Day, which carried the POC into its MVP phase; now productionalized and used by buyers and sellers across Target, who moved off spreadsheets to natural-language data analysis for forecasting and merchandise planning. Advised the team that took it to production.</li>
+          <li><span class="k">Chatbot-as-a-Service:</span> built the enterprise chatbot template from scratch — orchestrated the design, partnered with the internal quick-start template team to meet enterprise standards, migrated the front end from React to Next.js, integrated RAG, and automated the CI/CD pipeline for app creation, deployment, and validation. Product teams now launch a chatbot from a basic configuration instead of duplicating engineering effort — <span class="m">cutting one partner team's time-to-launch from weeks to days</span>; drove adoption through live onboarding, instructional videos, and quick-start documentation.</li>
+          <li><span class="k">Trend intelligence application:</span> built an application that ingests reports, videos, images, and spreadsheets, summarizes them, and answers follow-up questions anchored to the source — including page- and image-level referencing so conversations stay precise. Integrated Google Vertex AI as the model layer.</li>
+          <li><span class="k">Platform contributions:</span> proposed the indexing approach the platform's RAG-as-a-Service adopted — ingesting synthetic question, SQL, and metadata examples so retrieval returns contextually similar precedents, improving generated SQL — and built the Kotlin HTTP client the company's AI Studio uses to call the platform.</li>
+          <li>Designed the agent layers with Vertex AI, LangChain, and LangGraph — stateful, multi-step tool-using workflows rather than single-shot prompting, applying RAG and few-shot prompting — and built the full stack around them: React, Next.js, and TypeScript front ends over Python services on FastAPI and Flask, containerized with Docker and deployed through CI/CD.</li>
+        </ul>
+        <p class="award"><b>Recognized in writing by a senior product manager in merchandising</b> for leadership on the POC — bringing external consultants up to speed and coaching data analysts and data scientists through the workflows.</p>
+        <p class="stack"><b>Stack</b> — Python, Google Vertex AI, LangChain, LangGraph, FastAPI, Flask, vector databases, React, Next.js, TypeScript, Kotlin, Docker, CI/CD</p>
+      </article>
+
+      <article class="stint">
+        <div class="stint-head">
+          <h4>Lead Engineer, Parcel Platform — Last Mile Transportation</h4>
+          <span class="span">Apr 2022 – Apr 2024</span>
+        </div>
+        <p class="scope">Technical lead for the four-service portfolio powering Target's last-mile parcel network — a network averaging roughly $200M in expense savings — working across a team of 14 engineers.</p>
+        <ul>
+          <li>Set and evolved the architecture for four production services — shipment labeling and manifesting, delivery mode optimization, rate engine, and carrier capacity management — while coding and reviewing PRs daily.</li>
+          <li>Built the <span class="k">Rate Engine</span>, which prices origin-to-destination shipments in real time for guest orders, <span class="m">sustaining 400 TPS at 50 ms</span>, and the Delivery Mode Optimization service, which selects the cheapest viable carrier per shipment and feeds the network's expense-savings program.</li>
+          <li>Delivered an in-house shipment label and manifest system that generates carrier-compliant labels and transmits manifest data directly to carriers, replacing external dependencies — <span class="m">supporting package processing peaking at 100 TPS</span> across every distribution center and store-as-DC.</li>
+          <li>Built carrier capacity management to track and enforce daily volume limits across UPS, USPS, and FedEx, preventing tender rejections during peak.</li>
+          <li>Standardized resilience across the portfolio — retry, circuit breaker, and timeout policies on every service-to-service call — to contain carrier and downstream outages.</li>
+          <li><span class="k">Rebuilt the portfolio's alerting from scratch,</span> introducing structured exception types that moved alert ownership out of external routing rules and into the application layer, where the context lives — separating actionable alerts from informational noise and cutting on-call alert fatigue. Paired it with Grafana/InfluxDB dashboards and operational metrics for on-call visibility.</li>
+          <li>Established TDD as the team norm and built the end-to-end Cucumber suite that replaced manual endpoint-and-database validation on every release, eliminating hours of manual testing per cycle and serving as living documentation of the portfolio's business flows; owned performance testing for high-traffic services such as the Rate Engine before production release.</li>
+          <li>When corrupted rate-card data in a Kafka topic blocked multiple partner teams during peak seasonal testing, coordinated with business partners and drove a full data republish to restore the environment, unblocking every team without interruption to the test window.</li>
+          <li>Built a library that automates Kafka consumer management during deployments, and documented the portfolio's APIs with OpenAPI specs so contracts stay current with the code instead of drifting in a wiki.</li>
+          <li>Ran the portfolio architecture forum and mentored junior engineers on design, testing, and code quality.</li>
+        </ul>
+        <p class="stack"><b>Stack</b> — Kotlin, Java, Spring Boot, Micronaut, Spring Data, PostgreSQL, React, Kubernetes (Target Application Platform), Docker, Vela CI/CD, Grafana, InfluxDB</p>
+      </article>
+
+      <article class="stint">
+        <div class="stint-head">
+          <h4>Lead Engineer, Rate Engine &amp; Driver App — Domestic Transportation</h4>
+          <span class="span">Apr 2019 – Apr 2022</span>
+        </div>
+        <p class="scope">Led backend development for transportation pricing and load-tracking services.</p>
+        <ul>
+          <li>Designed and built the Rate Engine that returns shipping rates for customer orders across origin-destination pairs — the pricing backbone for downstream transportation decisions.</li>
+          <li>Built the Target Driver App backend: REST services and an event stream that capture truck driver load movements from pickup through delivery, giving Target real-time visibility into transportation spend. <span class="k">This delivery management platform and driver application is the subject of a filed US patent</span> (see below) — it cut the friction in onboarding external carriers, letting Target scale its carrier network faster.</li>
+          <li>Migrated services onto Spring Boot and Micronaut with PostgreSQL, containerized with Docker and deployed through Drone CI.</li>
+          <li>Introduced resilience patterns and BDD coverage across the services, and mentored engineers on test-driven development.</li>
+        </ul>
+        <p class="stack"><b>Stack</b> — Java, Kotlin, Spring Boot, Micronaut, Spring Data, PostgreSQL, REST, Docker, Drone CI</p>
+      </article>
+
+      <article class="stint">
+        <div class="stint-head">
+          <h4>Lead Engineer, Local Inject — Domestic Transportation</h4>
+          <span class="span">Dec 2016 – Mar 2019</span>
+        </div>
+        <p class="scope">Owned the USPS integration for shipping target.com orders to guests.</p>
+        <ul>
+          <li>Delivered Local Inject, the USPS last-mile integration for target.com orders — a significant reduction in per-parcel shipping cost versus prior carrier arrangements. Owned the service end to end, including deployment across all environments and 24/7 production support.</li>
+          <li>Among the first teams at Target to run production workloads on Kubernetes; built and deployed containerized Spring Boot microservices backed by PostgreSQL.</li>
+        </ul>
+        <p class="stack"><b>Stack</b> — Java, Spring Boot, Spring Data, PostgreSQL, REST, Kubernetes, Docker, Drone CI</p>
+      </article>
+
+      <article class="stint">
+        <div class="stint-head">
+          <h4>Senior Engineer, Domestic Transportation</h4>
+          <span class="span">Oct 2015 – Dec 2016</span>
+        </div>
+        <p class="scope">Supported the application portfolio moving goods from distribution centers to stores.</p>
+        <ul>
+          <li>Maintained and enhanced 11 applications underpinning domestic transportation, and led their migration off IBM WebSphere onto Tomcat running on RedHat OpenStack — cutting licensing cost and unblocking the move to open-source infrastructure. Provided 24/7 on-call support for the portfolio.</li>
+          <li><span class="k">Built an iBATIS-to-MyBatis conversion tool</span> that automatically translates legacy XML mappings — a prerequisite for every WebSphere-to-Tomcat migration at Target. Adopted across teams and eliminated hundreds of hours of manual conversion work.</li>
+        </ul>
+        <p class="stack"><b>Stack</b> — Java/J2EE, Spring MVC, Spring Batch, Spring JDBC, MyBatis/iBATIS, REST, SOAP, Oracle, DB2, WebSphere, Tomcat, UNIX</p>
+      </article>
+    </div>
+
+    <div class="employer">
+      <div class="emp-head">
+        <h3>Infosys Limited — Technology Lead</h3>
+        <span class="span">Aug 2015 – Oct 2015</span>
+      </div>
+      <article class="stint">
+        <ul>
+          <li><span class="k">Ameriprise Financial, Advisor Portal:</span> Built REST services (Jersey) and Spring MVC screens for the portal financial advisors use to guide clients on retirement, loans, and debt. Java, Oracle, WebSphere.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="employer">
+      <div class="emp-head">
+        <h3>Cognizant Technology Solutions — Associate → Associate Projects</h3>
+        <span class="span">Aug 2009 – Jul 2015</span>
+      </div>
+
+      <article class="client">
+        <div class="client-head">
+          <h4>Delta Air Lines — Delta Connection Pipeline</h4>
+          <span class="span">Jun 2013 – Jul 2015</span>
+        </div>
+        <ul>
+          <li>Built and supported a Tier 1 real-time flight operations platform processing <span class="m">120,000 ACARS messages per hour</span>, serving 5,000 users with 3,000 concurrent at peak — JMS/MDB listeners, SOAP and REST rule-engine services, and Spring MVC components for validation, delay rationalization, and departure/arrival forecasting, with alerting to airports and control centers. Owned technical design with Delta stakeholders and managed deployments through production.</li>
+        </ul>
+        <p class="stack"><b>Stack</b> — Java, Spring, iBATIS, Hibernate, Struts, JMS, MDB 3.0, Oracle 10g, WebSphere MQ, WAS 7.0</p>
+      </article>
+
+      <article class="client">
+        <div class="client-head">
+          <h4>JPMorgan Chase — Client Central</h4>
+          <span class="span">Jan 2011 – Jun 2013</span>
+        </div>
+        <ul>
+          <li>Delivered enhancements to JPMC's authoritative wholesale party reference data system — file feed processing, web service expansion, mass transaction processing — with <span class="m">zero IST, UAT, and production defects</span>. Led the decommission of legacy mainframe applications onto the Java platform and built a reusable reporting framework adopted across the program.</li>
+          <li><span class="k">Awards:</span> Oscar of the Month (Jun 2011) · Catalyst of the Quarter (Q3 2012) · Phoenix of the Quarter (Q1 2013)</li>
+        </ul>
+        <p class="stack"><b>Stack</b> — Java/J2EE, Struts, JAX-WS (SOAP), Oracle, WebSphere MQ</p>
+      </article>
+
+      <article class="client">
+        <div class="client-head">
+          <h4>AstraZeneca — Sapphire</h4>
+          <span class="span">Aug 2009 – Dec 2010</span>
+        </div>
+        <ul>
+          <li>Built the Java validation layer and owned the C# desktop front end for a clinical adverse-event monitoring system with a rules engine triggering regulatory reporting; authored its JUnit suite.</li>
+        </ul>
+        <p class="stack"><b>Stack</b> — Java 1.5, C#, JavaScript, Oracle 10g</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Patent</h2>
+    <p class="award"><b>Delivery Management Platform and Mobile Application</b> — US Patent Application #17558007. Carrier-onboarding platform paired with a driver mobile application covering last-mile and line-haul moves end to end: load assignment, in-transit status, and delivery confirmation at Target nodes.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Education</h2>
+    <div class="edu">
+      <span class="degree">Bachelor of Engineering, Electronics &amp; Communication Engineering</span>
+      <span class="school">Jeppiaar Engineering College, Anna University — Chennai, India · 2004–2008</span>
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>
